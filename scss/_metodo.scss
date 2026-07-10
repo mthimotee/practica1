@@ -1,13 +1,10 @@
 .metodo {
-  width: 70vw;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  width: 85vw;
+  max-width: 1100px;
+  margin: 40px auto;
 
   @include mobile {
-    grid-template-columns: 1fr;
-    justify-items: center;
+    width: 90vw;
   }
 }
 
@@ -16,19 +13,18 @@
   max-width: 300px;
   margin: auto;
   padding: 20px;
-  border: 1px solid #cc8c03;
+  border: 1px solid #ccc;
   box-sizing: border-box;
   align-items: center;
 
   &--destacada {
-    background-color: #ddaa7a;
+    background-color: #E09249;
   }
 
   &__imagen-wrapper {
     width: 100%;
     aspect-ratio: 4 / 3;
     overflow: hidden;
-    margin-bottom: 10px;
   }
 
   &__imagen {
@@ -41,22 +37,15 @@
   &__titulo {
     font-size: 1em;
     text-align: center;
-    padding-bottom: 10px;
     color: #ffffff;
   }
 
   &__boton {
-    background-color: #455683;
+    background-color: #004080;
     color: white;
-    width: 50%;
+    align-self: center;
+    width: 100%;
     text-align: center;
     padding: 10px 20px;
-    cursor: pointer;
-    margin-left: 63px;
-    margin-top: 10px;
-
-    &:hover {
-      background-color: #002f5f;
-    }
   }
 }
