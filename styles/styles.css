@@ -2,11 +2,17 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
 }
 
 body {
   font-family: Roboto;
   background-color: #F1DFC2;
+  overflow-x: hidden;
 }
 
 h1 {
@@ -27,7 +33,7 @@ h2 {
   justify-content: center;
   align-items: center;
   position: relative;
-  width: 100vw;
+  width: 100%;
 }
 @media (max-width: 768px) {
   .navbar {
@@ -97,8 +103,7 @@ h2 {
 main {
   font-size: 15px;
   font-family: Roboto;
-  width: 75vw;
-  margin: 0 auto;
+  width: 100%;
 }
 
 p {
@@ -159,6 +164,17 @@ footer .rrss {
 @media (max-width: 768px) {
   footer .rrss {
     width: 15vw;
+  }
+}
+
+.carrusel-home {
+  width: 75vw;
+  max-width: 1100px;
+  margin: 30px auto 0;
+}
+@media (max-width: 768px) {
+  .carrusel-home {
+    width: 90vw;
   }
 }
 
@@ -229,8 +245,11 @@ footer .rrss {
 @media (max-width: 768px) {
   .sara-foto {
     flex: 0 0 auto;
-    max-width: 250px;
+    max-width: 130px;
     margin: 0 auto;
+  }
+  .sara-foto img {
+    max-width: 130px;
   }
 }
 
